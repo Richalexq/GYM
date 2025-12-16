@@ -1,0 +1,30 @@
+
+GYM/
+|_.mvn\wrapper
+|          |__wrapper.properties
+|_.vscode
+|_sql
+|__src/
+|  |__main/
+|  |    |__java/
+|  |    |   |__com/
+|  |    |       |__GymApplication/
+|  |    |           |__controller/
+|  |    |                   |__AffiliatedController.java
+|  |    |           |__model/
+|  |    |                  |__AffiliatedModel.java
+|  |    |           |__repository/
+|  |    |                  |__AffiliatedRepository.java
+|  |    |           |__services/
+|  |    |                  |__Affiliatedservice.java
+|  |    |____________GymApplication.java/
+|  |    |____________Resources/
+|  |                        |__static/
+|  |                        |__templates/
+|  |                        |__application.properties/
+|  |                        
+|  |__Test/
+|      
+|__pom.xml
+|__README.md
+|__src/
